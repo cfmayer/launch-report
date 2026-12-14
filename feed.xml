@@ -5,10 +5,37 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/launch-report/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/launch-report/"/>
   <id>https://cfmayer.github.io/launch-report/</id>
-  <updated>2026-12-03T09:20:52-05:00</updated>
+  <updated>2026-12-14T10:51:50-05:00</updated>
   <author><name>The Launch Report</name></author>
   <icon>https://cfmayer.github.io/launch-report/apple-touch-icon.png</icon>
   <rights>The Launch Report is compiled from official agency releases, regulatory filings, orbital tracking data, public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased. Launch times change often; check with the launch provider before making plans.</rights>
+  <entry>
+    <title>Monday, December 14, 2026: Six launches, six successes, and the first Super Heavy reaches Florida</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/launch-report/issues/2026-12-14/"/>
+    <link rel="enclosure" type="application/pdf" length="819451" href="https://cfmayer.github.io/launch-report/issues/2026-12-14/launch-report-2026-12-14.pdf"/>
+    <id>https://cfmayer.github.io/launch-report/issues/2026-12-14/</id>
+    <published>2026-12-14T08:00:00-05:00</published>
+    <updated>2026-12-14T10:51:50-05:00</updated>
+    <summary type="html">&lt;p&gt;Six orbital launches have flown since the Dec. 10 issue, all successful: a Chinese Gaofen 7 mapping satellite on Thursday night, Russian military satellites on an Angara 1.2 and NROL-53 on a Falcon 9 on Friday, USSF-321 from California on Sunday night, and on Monday a Long March 12 with SatNet broadband satellites and Rocket Lab&#x27;s Electron with a single Earth-imaging satellite (&lt;a href=&quot;https://ll.thespacedevs.com/2.3.0/launches/previous/&quot;&gt;Launch Library 2&lt;/a&gt;). The year now stands at 293 orbital launch attempts and 285 successes.&lt;/p&gt;&lt;p&gt;&quot;Super Heavy has arrived at NASA&#x27;s Kennedy Space Center, bringing us one step closer to launching Starship from Florida,&quot; SpaceX &lt;a aria-label=&quot;posted: @SpaceX on X&quot; href=&quot;https://x.com/SpaceX/status/2132196745656356975&quot;&gt;posted&lt;/a&gt; on Sunday; in Texas, Booster 23 has completed its static fire ahead of Flight 16, no earlier than Dec. 20. The week ahead brings a Rocket Lab HASTE flight from Virginia on Tuesday, USSF-491 from Vandenberg on Wednesday and Ariane 6 with Europe&#x27;s Metop-SG B1 weather satellite on Thursday.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>Thursday, December 10, 2026: NROL-53 stands down in the final minute as BepiColombo&#x27;s orbiters part at Mercury</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/launch-report/issues/2026-12-10/"/>
+    <link rel="enclosure" type="application/pdf" length="866728" href="https://cfmayer.github.io/launch-report/issues/2026-12-10/launch-report-2026-12-10.pdf"/>
+    <id>https://cfmayer.github.io/launch-report/issues/2026-12-10/</id>
+    <published>2026-12-10T08:00:00-05:00</published>
+    <updated>2026-12-10T09:26:35-05:00</updated>
+    <summary type="html">&lt;p&gt;Two orbital launches have flown since the Dec. 7 issue, both successful: Eutelsat OneWeb broadband satellites on a Falcon 9 from California on Monday and six Chinese Yaogan 56 military satellites on a Long March 4B from Jiuquan on Wednesday (&lt;a href=&quot;https://ll.thespacedevs.com/2.3.0/launches/previous/&quot;&gt;Launch Library 2&lt;/a&gt;). SpaceX aborted Thursday&#x27;s launch of NROL-53 for the National Reconnaissance Office in the final minute of the countdown and will try again Friday, Spaceflight Now &lt;a href=&quot;https://x.com/SpaceflightNow/status/2131027928427209190&quot;&gt;reported&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;The year now stands at 287 orbital launch attempts and 279 successes, counting &lt;a href=&quot;https://planet4589.org/space/gcat/&quot;&gt;GCAT&lt;/a&gt; and Launch Library 2. ESA and JAXA&#x27;s two BepiColombo orbiters separated at Mercury, Blue Origin said it raised more than $10 billion, and the week ahead brings an Electron on Friday, the Space Force&#x27;s USSF-321 on Saturday and Ariane 6 with Metop-SG B1 on Dec. 17.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>Monday, December 7, 2026: Two Falcons fly, a Varda capsule lands and New Glenn&#x27;s upper stage fires</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/launch-report/issues/2026-12-07/"/>
+    <link rel="enclosure" type="application/pdf" length="415289" href="https://cfmayer.github.io/launch-report/issues/2026-12-07/launch-report-2026-12-07.pdf"/>
+    <id>https://cfmayer.github.io/launch-report/issues/2026-12-07/</id>
+    <published>2026-12-07T08:00:00-05:00</published>
+    <updated>2026-12-10T09:26:35-05:00</updated>
+    <summary type="html">&lt;p&gt;Two orbital launches have flown since the Dec. 3 issue, both Falcon 9s and both successful: MDA Space&#x27;s CHORUS radar satellites from Florida on Friday and NROL-132 for the National Reconnaissance Office from California on Saturday, a day late (&lt;a href=&quot;https://ll.thespacedevs.com/2.3.0/launches/previous/&quot;&gt;Launch Library 2&lt;/a&gt;). Varda Space Industries brought its W-7 capsule down in South Australia on Friday, its third landing in a month.&lt;/p&gt;&lt;p&gt;The year now stands at 285 orbital launch attempts and 277 successes, according to &lt;a href=&quot;https://planet4589.org/space/gcat/&quot;&gt;GCAT&lt;/a&gt;. Blue Origin fired a New Glenn second stage at NASA&#x27;s Stennis Space Center for the first time, and the week ahead brings OneWeb 21 this morning, two Long March 4B launches and Arianespace&#x27;s Ariane 6 with Metop-SG B1 on Dec. 17.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Thursday, December 3, 2026: A sea launch, a station prototype and a third Rassvet batch</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/launch-report/issues/2026-12-03/"/>
