@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/launch-report/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/launch-report/"/>
   <id>https://cfmayer.github.io/launch-report/</id>
-  <updated>2026-12-14T10:51:50-05:00</updated>
+  <updated>2026-12-17T10:50:45-05:00</updated>
   <author><name>The Launch Report</name></author>
   <icon>https://cfmayer.github.io/launch-report/apple-touch-icon.png</icon>
   <rights>The Launch Report is compiled from official agency releases, regulatory filings, orbital tracking data, public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased. Launch times change often; check with the launch provider before making plans.</rights>
+  <entry>
+    <title>Thursday, December 17, 2026: Two orbital launches, a HASTE flight, and Super Heavy on Florida&#x27;s pad</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/launch-report/issues/2026-12-17/"/>
+    <link rel="enclosure" type="application/pdf" length="782333" href="https://cfmayer.github.io/launch-report/issues/2026-12-17/launch-report-2026-12-17.pdf"/>
+    <id>https://cfmayer.github.io/launch-report/issues/2026-12-17/</id>
+    <published>2026-12-17T08:00:00-05:00</published>
+    <updated>2026-12-17T10:50:45-05:00</updated>
+    <summary type="html">&lt;p&gt;Two orbital launches have flown since Monday&#x27;s issue, both successful: CAS Space&#x27;s Kinetica-1 from a sea platform in the Yellow Sea on Tuesday night and a Falcon 9 with USSF-491 from Vandenberg early Thursday; Rocket Lab also flew a suborbital HASTE mission from Virginia on Wednesday (&lt;a href=&quot;https://ll.thespacedevs.com/2.3.0/launches/previous/&quot;&gt;Launch Library 2&lt;/a&gt;). The year now stands at 295 orbital launch attempts and 287 successes.&lt;/p&gt;&lt;p&gt;Booster 24 arrived at the Starship tower at Kennedy&#x27;s Launch Complex 39A early Thursday for tanking tests, &lt;a href=&quot;https://x.com/SpaceflightNow/status/2133510277006057843&quot;&gt;Spaceflight Now&lt;/a&gt; reported, and Starship Flight 16 is set for Sunday at 4:00 p.m. from Texas. Ariane 6 launches Europe&#x27;s Metop-SG B1 weather satellite tonight at 7:36 p.m., and ESA&#x27;s member states gave the agency a mandate to begin work on European crew transport.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Monday, December 14, 2026: Six launches, six successes, and the first Super Heavy reaches Florida</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/launch-report/issues/2026-12-14/"/>
