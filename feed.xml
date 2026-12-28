@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/launch-report/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/launch-report/"/>
   <id>https://cfmayer.github.io/launch-report/</id>
-  <updated>2026-12-25T09:44:49-05:00</updated>
+  <updated>2026-12-28T11:16:41-05:00</updated>
   <author><name>The Launch Report</name></author>
   <icon>https://cfmayer.github.io/launch-report/apple-touch-icon.png</icon>
-  <rights>The Launch Report is compiled from official agency releases, regulatory filings, orbital tracking data, public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased. Launch times change often; check with the launch provider before making plans.</rights>
+  <rights>The Launch Report is an independent twice-weekly digest of orbital launches, reentries and spaceflight regulation worldwide. Times are Eastern Standard Time (EST) unless labeled UTC. Quotes are verbatim; emoji in quoted posts are omitted for print.</rights>
+  <entry>
+    <title>Monday, December 28, 2026: Seven launches succeed across four days as Vega-C flies IRIDE and SLS rolls to Pad 39B</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/launch-report/issues/2026-12-28/"/>
+    <link rel="enclosure" type="application/pdf" length="993771" href="https://cfmayer.github.io/launch-report/issues/2026-12-28/launch-report-2026-12-28.pdf"/>
+    <id>https://cfmayer.github.io/launch-report/issues/2026-12-28/</id>
+    <published>2026-12-28T08:00:00-05:00</published>
+    <updated>2026-12-28T11:16:41-05:00</updated>
+    <summary type="html">&lt;p&gt;Seven orbital launches have flown since Thursday&#x27;s issue—all successful—bringing 2026 to 308 orbital attempts and 300 successes (&lt;a href=&quot;https://ll.thespacedevs.com/2.3.0/launches/previous/&quot;&gt;Launch Library 2&lt;/a&gt;; &lt;a href=&quot;https://planet4589.org/space/gcat/&quot;&gt;GCAT&lt;/a&gt;). Monday morning opened with Avio&#x27;s Vega-C lifting six radar satellites for Italy&#x27;s IRIDE constellation from Kourou, following Rocket Lab&#x27;s record 26th mission of 2026 from New Zealand on Sunday and SpaceX&#x27;s first dedicated Falcon 9 Starlink launch in 57 days on Saturday.&lt;/p&gt;&lt;p&gt;China logged three flights across Xichang, Jiuquan and the Yellow Sea, and Russia launched a suspected early-warning satellite from Plesetsk on Christmas night. On the ground, NASA rolled the Artemis III Space Launch System (SLS) &quot;short stack&quot; out of the Vehicle Assembly Building (VAB) toward Launch Complex 39B Monday morning for a cryogenic tanking test of redesigned hydrogen seals (&lt;a href=&quot;https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/&quot;&gt;NASASpaceflight&lt;/a&gt;).&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Thursday, December 24, 2026: Starship completes its first full recovery; three launches succeed since Monday</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/launch-report/issues/2026-12-24/"/>
